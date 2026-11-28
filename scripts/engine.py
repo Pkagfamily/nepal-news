@@ -586,17 +586,17 @@ def main():
     night = time.gmtime(NOW + 20700).tm_hour < 6
     try:
         # one copy per notice (the same notice can be linked under two addresses)
-        if not state.get("official_dedupe_v1"):
+        if not state.get("official_dedupe_v2"):
             seen_t, kept = set(), []
             for x in stories:
                 if x.get("official"):
-                    key = (x["official"], x.get("orig_title", x["headline"]))
+                    key = official.canon(x["url"])
                     if key in seen_t:
                         continue
                     seen_t.add(key)
                 kept.append(x)
             stories[:] = kept
-            state["official_dedupe_v1"] = True
+            state["official_dedupe_v2"] = True
         have = {x["id"] for x in stories}
         have_t = {(x["official"], x.get("orig_title")) for x in stories if x.get("official")}
         new_off, off_report = official.run(writers[0], state, NOW, night=night)
@@ -637,6 +637,10 @@ def main():
     # 4. publish
     stories.sort(key=lambda s: s["ts"], reverse=True)
     stories = stories[:MAX_STORIES]
+    # stories written before the stricter rule-change test (2026-11-28 16:42 UTC) keep no rule flag
+    for s in stories:
+        if s.get("rule") and not s.get("official") and s.get("at", 0) < 1795884149:
+            s["rule"] = False
     public = [{k: v for k, v in s.items() if k not in ("orig_title", "also_t")} for s in stories]
     save("feed", {"v": 1, "ts": NOW, "stories": public})
     # small file with only what changed in the last 6 hours + the list of current stories, so the app
@@ -655,6 +659,9 @@ def main():
     save("pulse", {"v": 1, "ts": NOW, "major": major, "business": business, "count": len(stories), "heads": heads})
     # the business week: rule changes, official notices, trade disruptions and textile news of the last 8 days
     week = {w["id"]: w for w in state.get("week", []) if w["ts"] >= NOW - 8 * 86400}
+    for w in week.values():
+        if w.get("rule") and not w.get("official") and w["ts"] < 1795884149:
+            w["rule"] = False
     for s in stories:
         if s["ts"] >= NOW - 8 * 86400 and (s.get("rule") or s.get("official") or s.get("tag") in ("goods delayed", "road closed", "strike", "india side", "auction", "tender")
                                          or s["cat"] in ("Tax & Customs", "Trade & Transport", "Textile & Fabric")):
@@ -664,7 +671,7 @@ def main():
     save("week", {"v": 1, "ts": NOW, "items": state["week"]})
     save("state", {"official_v2": state.get("official_v2"), "trade": state.get("trade"), "week": state.get("week", []),
                    "daily": state.get("daily", {}), "gh_probe": state.get("gh_probe"), "sweep_at": state.get("sweep_at", 0), "seen": seen, "queue": queue[:900], "ai": writer.state, "last_search": state.get("last_search", 0), "cleanup_v1": True,
-                   "archived": state.get("archived", [])[-800:], "official_dedupe_v1": state.get("official_dedupe_v1", False), "audit": audit[-60:],
+                   "archived": state.get("archived", [])[-800:], "official_dedupe_v2": state.get("official_dedupe_v2", False), "audit": audit[-60:],
                    "rejects": (state.get("rejects", []) + writer.rejects)[-20:]})
 
     status = {
