@@ -586,22 +586,23 @@ def main():
     night = time.gmtime(NOW + 20700).tm_hour < 6
     try:
         # one copy per notice (the same notice can be linked under two addresses)
-        if not state.get("official_dedupe_v2"):
+        if not state.get("official_dedupe_v3"):
             seen_t, kept = set(), []
             for x in stories:
                 if x.get("official"):
-                    key = official.canon(x["url"])
+                    key = (x["official"], x["headline"].strip().lower())
                     if key in seen_t:
                         continue
                     seen_t.add(key)
                 kept.append(x)
             stories[:] = kept
-            state["official_dedupe_v2"] = True
+            state["official_dedupe_v3"] = True
         have = {x["id"] for x in stories}
-        have_t = {(x["official"], x.get("orig_title")) for x in stories if x.get("official")}
+        have_t = {(x["official"], x.get("orig_title")) for x in stories if x.get("official")} | \
+            {(x["official"], x["headline"]) for x in stories if x.get("official")}
         new_off, off_report = official.run(writers[0], state, NOW, night=night)
         for st in new_off:
-            if st["id"] not in have and (st["official"], st["orig_title"]) not in have_t:
+            if st["id"] not in have and (st["official"], st["orig_title"]) not in have_t and (st["official"], st["headline"]) not in have_t:
                 st["at"] = NOW
                 stories.append(st)
     except Exception as ex:
@@ -671,7 +672,7 @@ def main():
     save("week", {"v": 1, "ts": NOW, "items": state["week"]})
     save("state", {"official_v2": state.get("official_v2"), "trade": state.get("trade"), "week": state.get("week", []),
                    "daily": state.get("daily", {}), "gh_probe": state.get("gh_probe"), "sweep_at": state.get("sweep_at", 0), "seen": seen, "queue": queue[:900], "ai": writer.state, "last_search": state.get("last_search", 0), "cleanup_v1": True,
-                   "archived": state.get("archived", [])[-800:], "official_dedupe_v2": state.get("official_dedupe_v2", False), "audit": audit[-60:],
+                   "archived": state.get("archived", [])[-800:], "official_dedupe_v3": state.get("official_dedupe_v3", False), "audit": audit[-60:],
                    "rejects": (state.get("rejects", []) + writer.rejects)[-20:]})
 
     status = {
