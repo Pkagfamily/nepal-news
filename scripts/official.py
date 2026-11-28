@@ -42,7 +42,7 @@ SOURCES = [
 SKIP = re.compile(r"सरुवा|भर्ना|अन्तर्वार्ता|अन्तरवार्ता|नियुक्ति|दरखास्त|परीक्षा|सक्षमता|तालिम|प्रशिक्षण|शुभकामना|नारा|"
                   r"सम्पर्क नम्बर|सूचना अधिकारी|हकदावी|दावी गर्न|दाबी गर्न|बोलपत्र|दरभाउपत्र|LOI|आसयको|आशयको|खरिद|"
                   r"कार्यालय समय|स्थानान्तरण|vacancy|interview|recruit|transfer|training|tender|procurement|"
-                  r"अनुगमन प्रेस विज्ञप्ति|निरीक्षण अधिकृत|मूल्य विश्लेषण प्रतिवेदन|दररेट पेश|प्रेस विज्ञप्ति \(SASEC|स्मरण हस्तान्तरण|पुरस्कार|journalism|पत्रकारिता", re.I)
+                  r"आचरण|सम्पर्क व्यक्ति|सम्पर्क अधिकारी|सम्पर्क बिन्दु|नैतिकता|focal|अनुगमन प्रेस विज्ञप्ति|निरीक्षण अधिकृत|मूल्य विश्लेषण प्रतिवेदन|दररेट पेश|प्रेस विज्ञप्ति \(SASEC|स्मरण हस्तान्तरण|पुरस्कार|journalism|पत्रकारिता", re.I)
 AUCTION = re.compile(r"लिलाम|auction", re.I)
 
 DOC_SYSTEM = ai.SYSTEM.split("Strict rules:")[0].replace(
@@ -86,8 +86,15 @@ def _clean(s):
     return re.sub(r"\s+", " ", htmllib.unescape(re.sub(r"<[^>]+>", " ", s or ""))).strip()
 
 
+def canon(url):
+    """The same notice is linked under different addresses (with or without its title words): keep one."""
+    u = urllib.parse.urlsplit(url)
+    m = re.search(r"/(content|news|notices)/(\d+)", u.path)
+    return f"{u.netloc.replace('www.', '')}/{m.group(1)}/{m.group(2)}" if m else f"{u.netloc.replace('www.', '')}{u.path.rstrip('/')}"
+
+
 def oid(url):
-    return "of" + hashlib.sha1(url.encode()).hexdigest()[:14]
+    return "of" + hashlib.sha1(canon(url).encode()).hexdigest()[:14]
 
 
 def list_items(src):
@@ -204,6 +211,7 @@ def run(writer, state, now, night=False, limit=4):
     """Checks the offices (every 5 minutes) and explains new notices. Returns new stories and a report."""
     o = state.setdefault("official_v2", {"seen": {}, "queue": []})
     report = {}
+    o["seen"] = {canon(k): v for k, v in o["seen"].items()}
     if o.get("checked", 0) <= now - 5 * 60:
         o["checked"] = now
         first = not o["seen"]
@@ -220,9 +228,9 @@ def run(writer, state, now, night=False, limit=4):
             top = o.setdefault("max_id", {}).get(src["office"], 0)
             newest = sorted({num(u) for u, _ in items if num(u)}, reverse=True)[:3]
             for u, t in items:
-                if u in o["seen"]:
+                if canon(u) in o["seen"]:
                     continue
-                o["seen"][u] = now
+                o["seen"][canon(u)] = now
                 n = num(u)
                 if first or src["office"] not in o["max_id"]:
                     # the very first time: only the newest 3 of each office (no flood of old notices)

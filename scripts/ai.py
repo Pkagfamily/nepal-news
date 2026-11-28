@@ -76,7 +76,8 @@ Strict rules:
 - "rule_change": true ONLY if the story reports an actual new or changed rule, rate or price that affects
   businesses or traders: customs duty, tariffs, VAT, excise, income tax, import/export rules or bans, quotas,
   customs valuation, Nepal Rastra Bank directives, policy or interest rates, fuel price changes, and any rule
-  about textiles or garments. Plain market reports, opinions, speeches and proposals not yet decided are false.
+  about textiles or garments. Plain market reports, opinions, speeches, plans, strategies, appointments, roads or services opening or
+  closing, and proposals not yet decided are false.
 - "major": true ONLY for rare, nationally important breaking news that most people in Nepal would want
   to know immediately: a disaster or accident with several deaths, a new prime minister or government
   falling, a nationwide shutdown or curfew, a big earthquake. Routine arrests, statements, protests,
