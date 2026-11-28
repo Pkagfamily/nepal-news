@@ -23,6 +23,9 @@ CATS = ["Politics", "Share Market", "Gold & Silver", "Fuel & Oil", "Tax & Custom
 BUSINESS = {"Tax & Customs", "Trade & Transport", "Textile & Fabric", "Business", "Banking & Finance", "Economy",
             "Fuel & Oil", "Share Market", "Gold & Silver"}
 
+# trader notes: not for share-market or gold stories (other apps cover those) – never market tips
+NOTE_CATS = BUSINESS - {"Share Market", "Gold & Silver"}
+
 TAGS = ["none", "goods delayed", "road closed", "strike", "india side", "power cut", "water cut", "traffic", "auction", "tender"]
 
 SYSTEM = """You are a senior editor at an English-language newspaper in Kathmandu.

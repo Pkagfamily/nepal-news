@@ -201,7 +201,7 @@ def explain(writer, src, url, title, found):
         "major": False, "rule": bool(res.get("rule_change")) and cat in ai.BUSINESS, "orig_title": title,
         "tag": "" if tag == "none" else tag,
         "auction_type": "" if res.get("auction_type") in (None, "none") or tag != "auction" else res["auction_type"],
-        "trader_note": res.get("trader_note", "") if cat in ai.BUSINESS else "", "effective_bs": res.get("effective_bs", ""),
+        "trader_note": res.get("trader_note", "") if cat in ai.NOTE_CATS else "", "effective_bs": res.get("effective_bs", ""),
         "keys": [k.strip() for k in res.get("keys", []) if k.strip()][:6], "by": res.get("_model"),
     }
     return story, None

@@ -543,7 +543,7 @@ def main():
             "orig_title": b["title"], "also_t": b.get("also_t", []),
             "tag": "" if res.get("tag") in (None, "none") else res["tag"],
             "auction_type": "" if res.get("auction_type") in (None, "none") or res.get("tag") != "auction" else res["auction_type"],
-            "trader_note": (res.get("trader_note") or "").strip() if res.get("category") in ai.BUSINESS else "",
+            "trader_note": (res.get("trader_note") or "").strip() if res.get("category") in ai.NOTE_CATS else "",
             "effective_bs": valid_bs(res.get("effective_bs"), b["text"] + " " + b["title"]),
             "keys": [k.strip() for k in res.get("keys", []) if isinstance(k, str) and k.strip()][:6],
             "by": res["_model"], "at": NOW,
