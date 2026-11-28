@@ -538,11 +538,12 @@ def main():
             "ts": b["ts"], "cat": "Auto · India & World" if b.get("scope") == "world" else
                    (res["category"] if res["category"] in CATEGORIES else "Society"),
             "headline": res["headline"], "points": res["points"], "summary": res["summary"],
-            "body": res["body"], "major": bool(res.get("major")), "rule": bool(res.get("rule_change")),
+            "body": res["body"], "major": bool(res.get("major")),
+            "rule": bool(res.get("rule_change")) and (res.get("category") in ai.BUSINESS),
             "orig_title": b["title"], "also_t": b.get("also_t", []),
             "tag": "" if res.get("tag") in (None, "none") else res["tag"],
             "auction_type": "" if res.get("auction_type") in (None, "none") or res.get("tag") != "auction" else res["auction_type"],
-            "trader_note": (res.get("trader_note") or "").strip(),
+            "trader_note": (res.get("trader_note") or "").strip() if res.get("category") in ai.BUSINESS else "",
             "effective_bs": valid_bs(res.get("effective_bs"), b["text"] + " " + b["title"]),
             "keys": [k.strip() for k in res.get("keys", []) if isinstance(k, str) and k.strip()][:6],
             "by": res["_model"], "at": NOW,
@@ -648,7 +649,7 @@ def main():
                                                    "effective_bs", "trader_note", "keys", "url", "source")}
     state["week"] = sorted(week.values(), key=lambda w: w["ts"])
     save("week", {"v": 1, "ts": NOW, "items": state["week"]})
-    save("state", {"official": state.get("official"), "trade": state.get("trade"), "week": state.get("week", []),
+    save("state", {"official_v2": state.get("official_v2"), "trade": state.get("trade"), "week": state.get("week", []),
                    "daily": state.get("daily", {}), "gh_probe": state.get("gh_probe"), "sweep_at": state.get("sweep_at", 0), "seen": seen, "queue": queue[:900], "ai": writer.state, "last_search": state.get("last_search", 0), "cleanup_v1": True,
                    "archived": state.get("archived", [])[-800:], "audit": audit[-60:],
                    "rejects": (state.get("rejects", []) + writer.rejects)[-20:]})

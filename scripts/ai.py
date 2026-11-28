@@ -19,6 +19,10 @@ GH_MODELS = "https://models.github.ai/inference/chat/completions"
 GH_LIST = []                   # GitHub Models was shut down on 30 July 2026 – no free backup left
 CATS = ["Politics", "Share Market", "Gold & Silver", "Fuel & Oil", "Tax & Customs", "Banking & Finance", "Business", "Trade & Transport", "Textile & Fabric", "Automobile", "Auto · India & World", "Economy", "Kathmandu", "Provinces", "Crime", "Weather & Disasters", "Society", "Health", "Education", "Sports", "Entertainment", "Technology", "Tourism", "Agriculture", "Energy", "Infrastructure", "Diaspora", "World & Nepal"]
 
+# Categories where rule changes and trader notes matter (business, money and goods)
+BUSINESS = {"Tax & Customs", "Trade & Transport", "Textile & Fabric", "Business", "Banking & Finance", "Economy",
+            "Fuel & Oil", "Share Market", "Gold & Silver"}
+
 TAGS = ["none", "goods delayed", "road closed", "strike", "india side", "power cut", "water cut", "traffic", "auction", "tender"]
 
 SYSTEM = """You are a senior editor at an English-language newspaper in Kathmandu.
@@ -84,10 +88,11 @@ Strict rules:
   route change), "auction" (a government, bank, police or customs auction of goods, vehicles or property),
   "tender" (a government tender to buy fabric, cloth, uniforms or textile goods). Otherwise "none".
 - "auction_type": only when tag is "auction": "vehicles", "fabric & clothes", "goods", "property" or "other"; else "none".
-- "trader_note": only for stories in Tax & Customs, Trade & Transport, Textile & Fabric, Business, Banking & Finance,
-  Economy or Fuel & Oil: ONE short sentence starting with what it means for traders/importers in Nepal, based
-  strictly on what the article says (no new facts, numbers or guesses). If the article does not make the
-  effect clear, use "". Never give advice to buy or sell.
+- "trader_note": "" unless the article reports something that DIRECTLY changes costs, prices, duties or taxes,
+  supply of goods, demand, bank credit or interest, payments, or the movement of goods for traders and importers
+  in Nepal. Then ONE short sentence on that effect, based strictly on the article (no new facts, numbers or
+  guesses, no advice to buy or sell). Staff appointments, promotions, awards, trainings, company events,
+  profits of one company, politics, crime, visas and anything else: "".
 - "effective_bs": only when the article states the exact date a new rule, rate or price starts: that date as
   BS "YYYY-MM-DD" with Western digits, copied from the article; otherwise "".
 - "keys": 3 to 6 short English names that identify what the story is about (organisations, people, places,

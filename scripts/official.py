@@ -191,10 +191,10 @@ def explain(writer, src, url, title, found):
         "id": oid(url), "url": url, "source": src["name"], "official": src["office"], "also": [],
         "ts": found, "cat": cat, "headline": res["headline"], "points": [p.strip() for p in res.get("points", []) if p.strip()][:5],
         "summary": res.get("summary", ""), "body": [p.strip() for p in res.get("body", []) if p.strip()],
-        "major": False, "rule": bool(res.get("rule_change")), "orig_title": title,
+        "major": False, "rule": bool(res.get("rule_change")) and cat in ai.BUSINESS, "orig_title": title,
         "tag": "" if tag == "none" else tag,
         "auction_type": "" if res.get("auction_type") in (None, "none") or tag != "auction" else res["auction_type"],
-        "trader_note": res.get("trader_note", ""), "effective_bs": res.get("effective_bs", ""),
+        "trader_note": res.get("trader_note", "") if cat in ai.BUSINESS else "", "effective_bs": res.get("effective_bs", ""),
         "keys": [k.strip() for k in res.get("keys", []) if k.strip()][:6], "by": res.get("_model"),
     }
     return story, None
@@ -202,7 +202,7 @@ def explain(writer, src, url, title, found):
 
 def run(writer, state, now, night=False, limit=4):
     """Checks the offices (every 5 minutes) and explains new notices. Returns new stories and a report."""
-    o = state.setdefault("official", {"seen": {}, "queue": []})
+    o = state.setdefault("official_v2", {"seen": {}, "queue": []})
     report = {}
     if o.get("checked", 0) <= now - 5 * 60:
         o["checked"] = now
@@ -242,6 +242,8 @@ def run(writer, state, now, night=False, limit=4):
     out = []
     if night:
         return out, report
+    # notices get their own time with the AI (the news writers may have used up the round's time)
+    writer.deadline = max(writer.deadline, time.time() + 100)
     keep = []
     for q in o["queue"]:
         if len(out) >= limit or writer.exhausted():
@@ -252,9 +254,10 @@ def run(writer, state, now, night=False, limit=4):
         if story:
             out.append(story)
         else:
-            q["tries"] = q.get("tries", 0) + 1
+            if why != "AI busy":                 # waiting for the AI is not a failed try
+                q["tries"] = q.get("tries", 0) + 1
             report.setdefault("problems", []).append(f"{q['office']}: {q['title'][:60]} – {why}")
-            if q["tries"] < 3 and why != "not readable":
+            if q.get("tries", 0) < 3 and why != "not readable":
                 keep.append(q)
     o["queue"] = [q for q in keep if q["found"] >= now - 3 * 86400]
     return out, report
