@@ -1,0 +1,132 @@
+OK  Onlinekhabar            40 stories  https://www.onlinekhabar.com/feed  साबा बास्केटबल च्याम्पियनसिपमा नेपालको विजयी सुरुव (4h old) / पुरुष हक्कीमा कोशी, एपीएफ, मधेश र बागमतीको जीत (4h old) / दशौँ राष्ट्रिय खेलकुद : तेक्वान्दोमा विभागीय वर्चस (4h old)
+NO  Kantipur                 0 stories  https://ekantipur.com/feed: HTTP 403  
+OK  Setopati                 5 stories  https://www.setopati.com/feed  पोखरीमा डुबेर दुई किशोरको मृत्यु (6h old) / १९ वर्षपछि वैदेशिक रोजगार ऐनमा व्यापक संशोधन (8h old) / सलमान खानको सिनेमा हेर्न स्कुलबाट भागेका थियौं, हल (8h old)
+OK  Ratopati                24 stories  https://www.ratopati.com/feed  घरमै पुगेर अपाङ्गता भएका चार जनालाई नागरिकता प्रदा (3h old) / म्यानचेस्टर युनाइटेडद्वारा कोभेन्ट्री ३–१ ले पराजि (3h old) / १२ बजे १२ समाचार : यस्ता छन् आजका प्रमुख समाचारहरु (3h old)
+NO  Nagarik                  0 stories  https://nagariknews.nagariknetwork.com/rss: HTTP 404  
+OK  Himal Khabar             5 stories  https://www.himalkhabar.com/feed  सेनाको राजनीतिक नियुक्तिमाथि प्रश्न (33h old) / रसुवा बाढीका विस्थापित टहरा बनाउँदै, पाएनन् सरकारक (82h old) / प्रधानमन्त्रीको भारत भ्रमण राजकीय थिएन, त्यसैले त् (126h old)
+OK  Baahrakhari              5 stories  https://baahrakhari.com/feed  एपीएफको विजयी यात्रा कायमै, कर्णाली नौ विकेटले परा (5h old) / पदक तालिकामा आर्मीको वर्चस्व, सहआयोजक कर्णाली ११औँ (5h old) / सेपाकताक्रोमा आर्मीलाई दोहोरो स्वर्ण (5h old)
+NO  Ujyaalo                  0 stories  https://ujyaaloonline.com/feed: HTTP 403  
+NO  Lokantar                 0 stories  https://lokaantar.com/feed: HTTP 404  
+NO  Nepal Press              0 stories  https://www.nepalpress.com/feed: HTTP 403  
+OK  Annapurna Post          20 stories  https://annapurnapost.com/rss  राहुल गान्धीसँग गठबन्धन नगर्ने प्रशान्त किशोरको स् (0h old) / अमेरिकामा २००९ को फोर्ट हुड आक्रमणका दोषीलाई गोली  (0h old) / नवलपुरमा गुडिरहेको पिकअपबाट खसेर एक जनाको मृत्यु (0h old)
+OK  Gorkhapatra             10 stories  https://gorkhapatraonline.com/rss  गीतकार सागर उदास पुरस्कृत (4h old) / दसौँ राष्ट्रिय खेलकुद : कोशी प्रदेशलाई स्वर्ण (4h old) / खार्पुको स्टिल ट्रष्ट मोटरेवल पुलको निर्माण कार्य  (4h old)
+OK  Kathmandu Post          40 stories  https://kathmandupost.com/rss  World Bank aims to match record $100 billion fundi (0h old) / Baburam Marasini sought health care for the poor.  (0h old) / Landmark win over Canada puts Kuwait on the map in (0h old)
+NO  myRepublica              0 stories  https://myrepublica.nagariknetwork.com/feed: HTTP 404  
+OK  Himalayan Times         40 stories  https://thehimalayantimes.com/rssFeed/15  Social media turns Mustang's Dhumba Lake into emer (13h old) / Major parties must review their conduct and workin (33h old) / Police engage students in dialogue on cybercrime,  (34h old)
+OK  Online Khabar English   20 stories  https://english.onlinekhabar.com/feed  The problem with performative activism (12h old) / With the manuscript abroad, Nardevi’s mask repair  (15h old) / Govt declares 3,292 missing flood victims dead, cl (17h old)
+OK  Onlinekhabar (business)  40 stories  https://www.onlinekhabar.com/content/business/feed  एआई–निर्मित सङ्गीतमा युट्युबको कडाइ, सब्सक्रिप्सन  (6h old) / माटो बचाऔं (20h old) / किन कार्यान्वयनमा आउन सकेन सुनका गहना बैंकमा निक्ष (30h old)
+OK  Annapurna Post (business)  20 stories  https://annapurnapost.com/rss/economy  राहुल गान्धीसँग गठबन्धन नगर्ने प्रशान्त किशोरको स् (0h old) / अमेरिकामा २००९ को फोर्ट हुड आक्रमणका दोषीलाई गोली  (0h old) / नवलपुरमा गुडिरहेको पिकअपबाट खसेर एक जनाको मृत्यु (0h old)
+OK  Online Khabar English (business)  20 stories  https://english.onlinekhabar.com/category/economy/feed  Eight years on, gold deposit scheme remains unused (20h old) / NEPSE falls 16 points as turnover rises (36h old) / Agriculture committee explores expanding Mahabhara (39h old)
+OK  Bizmandu                15 stories  https://bizmandu.com/feed  महँगो बिजुलीको मारले पाकिस्तानमा सोलार क्रान्ति, द (6h old) / आर्थिक कूटनीतिबारे नवनियुक्त राजदूतहरुसँग महासंघको (7h old) / पूर्वाधार सम्मेलनअघि लगानीको सुरक्षा सुनिश्चित गर् (10h old)
+OK  Arthasarokar            20 stories  https://arthasarokar.com/feed  क्यानडा पठाउने भन्दै १ लाख ६० हजार रुपैयाँ ठग्ने म (33h old) / हकप्रद सेयर जारी गर्न बैंकहरूलाई बाटो खोल्यो, अब प (34h old) / बुक बिल्डिङबाट आईपीओ ल्याउने तयारी गरेको नेपाल सेर (35h old)
+NO  Aarthik News             0 stories  https://aarthiknews.com/feed: HTTP 403  
+OK  Clickmandu              10 stories  https://clickmandu.com/feed  लगानी र पूर्वाधारमा कानुनी बाटो खोल्दै सरकार, अध्य (10h old) / रवि लामिछानेसँग भारतीय राजदूतको भेट, नेपाल–भारत सम (10h old) / अमेरिकी भिसा लिन अब पाँच वर्षको सामाजिक सञ्जाल खोत (11h old)
+OK  Karobar Daily           40 stories  https://www.karobardaily.com/feed  पशुपतिमा आइतबार र मंगलबार बहुमूल्य गरगहना देखाइने (10h old) / यस्ता छन् आज मन्त्रिपरिषद् बैठकका निर्णय (10h old) / वीरगन्ज नाकामा निर्यात बढे पनि व्यापार घाटा उच्च (14h old)
+OK  Abhiyan Daily           20 stories  https://abhiyandaily.com/feed  बाढीपीडितका लागि केही दिनभित्रै आवास निर्माण सुरु  (0h old) / मल अभाव हटाउन उत्पादन र वितरणमा निजी क्षेत्रलाई प् (0h old) / म वारेन बफेटको छोरा हुँ, आखिर मानिसलाई कति सम्पत्त (0h old)
+OK  New Business Age        20 stories  https://www.newbusinessage.com/feed  Cabinet Approves Bill to Overhaul Foreign Employme (0h old) / Government Offers Up to Rs 52.5 Million in Film Gr (0h old) / RBI Raises Repo Rate by 50 bps to 6%, Retains Cali (0h old)
+OK  Nepal Live Today        10 stories  https://www.nepallivetoday.com/feed  Media’s role vital to strengthen democracy: Speake (17055h old) / Two people arrested for offensive conduct after NP (17103h old) / PM Oli felicitates NPL Champions Janakpur Bolts (17127h old)
+OK  Rising Nepal            10 stories  https://risingnepaldaily.com/rss  NA Chair Dahal emphasizes collaboration among 3-ti (8h old) / Concerted efforts must to end dowry system: Deputy (9h old) / Govt to accept 19.98 million Swiss francs in grant (9h old)
+OK  Desh Sanchar            11 stories  https://deshsanchar.com/feed  बेलायतमा नयाँ कारको बिक्रीमा वृद्धि, विद्युतीय सवा (4h old) / पाकिस्तानमा खानी क्षेत्रमा विद्रोही समूहको आक्रमण, (5h old) / अमेरिकामा सन् २०२६ मा दादुराका करिब सात हजार सङ्क् (5h old)
+OK  Khabarhub                9 stories  https://khabarhub.com/feed  बनबासामा नेपाल–भारत सीमा बैठक, सीमापार अपराध नियन् (5h old) / महिला हिंसाविरुद्ध अछाममा अन्तरपालिका महिला भलिबल  (5h old) / मोटरसाइकल दुर्घटनामा एक युवकको मृत्यु (6h old)
+NO  Kantipur (alt)           0 stories  https://kantipurdaily.com/feed: HTTP 404  
+OK  ShareSansar             13 stories  https://www.sharesansar.com/category/latest  
+OK  Mero Lagani              8 stories  https://merolagani.com/NewsList.aspx  
+NO  Kantipur (business)      0 stories  https://ekantipur.com/business: HTTP 403  
+OK  B360 Nepal               5 stories  https://www.b360nepal.com/feed  MAW Vriddhi launches Changan NEVO Q05 in Itahari,  (31h old) / DOCHAA secures Rs 25m investment from Saurabh Jyot (36h old) / How the Nvidia scandal exposes Chinese access to U (37h old)
+NO  Bizshala                 0 stories  https://bizshala.com/feed: HTTP 404  
+OK  Nepalnews               12 stories  https://www.nepalnews.com/feed  फ्रान्सले रुसी पर्यटक भिसाको सङ्ख्या आधा घटाउने (5h old) / मुस्ताङको ध्ये थाङसुङमा भूमिगत पानीको स्रोत खोजिँद (6h old) / रसुवा-भोटेकोशी बाढी : मृत्यु र बेपत्ता हुनेको संख् (6h old)
+NO  Nepalnews English        0 stories  https://english.nepalnews.com/feed: HTTP 403  
+OK  Ratopati English        30 stories  https://english.ratopati.com/feed  Manchester United Defeats Coventry City 3-1 in Eng (3h old) / Aston Villa Draws 3-3 with Crystal Palace After Dr (4h old) / International Cooperative Peace Conference to be H (5h old)
+NO  Spotlight Nepal          0 stories  https://www.spotlightnepal.com/feed: HTTP 403  
+OK  NEPSE Trading           11 stories  https://nepsetrading.com/news  
+OK  Bizshala (page)         30 stories  https://www.bizshala.com/  
+NO  Online Khabar English (business2)   0 stories  https://english.onlinekhabar.com/category/business/feed: no stories in feed  
+OK  Onlinekhabar (auto)     39 stories  https://www.onlinekhabar.com/content/auto/feed  ७५ लाखका एसयूभीमा अपेक्षा गरिने सुविधा अब ५१.९९ ला (86h old) / साझा बसले अब वीरगञ्जमा पनि सेवा दिने, तोकियो रुट (129h old) / विद्यार्थीका आविष्कारदेखि हाइब्रिड कारसम्म, अटोनेप (158h old)
+OK  Online Khabar English (auto)  20 stories  https://english.onlinekhabar.com/category/auto/feed  Yamaha unveils Fascino 125 FI Hybrid in Nepal, pri (159h old) / Yamaha unveils new grey-green XSR 155 variant at N (302h old) / Yamaha XSR 155 combines retro styling with modern  (730h old)
+OK  Techpana                 4 stories  https://www.techpana.com/feed  Meta is reducing the reach of Facebook and Instagr (46h old) / Tribhuvan University Introduces Paid Internships f (46h old) / China Proposes Rules to Prevent People from Develo (46h old)
+NO  Gadgetbyte Nepal         0 stories  https://gadgetbytenepal.com/feed: HTTP 404  
+NO  Auto Life Nepal          0 stories  https://autolifenepal.com/feed: ConnectionError: HTTPSConnectionPool(host='autolifenepal.com', port=443): Max retries exceeded with url: /feed (Caused by NameResolutionError("HTTPSConnection(host='autolifenepal.com', port=443): Failed to resolve 'autolifenepal.com' ([Errno -2] Name or service not kn  
+OK  Nepal Drives             5 stories  https://nepaldrives.com/feed  Changan Nevo Q05 Launched in Itahari and Butwal (30h old) / Honda Alpha EV Launched in India at Rs 18.99 Lakh  (84h old) / iCaur Robox Concept Breaks Away From Boxy SUV Desi (85h old)
+NO  Autonepal                0 stories  https://autonepal.com/feed: no stories in feed  
+NO  Ultimate Nepal           0 stories  https://www.ultimatenepal.com/feed: no stories in feed  
+NO  Tech Lekh                0 stories  https://www.techlekh.com/feed: no stories in feed  
+OK  Rushlane                 8 stories  https://www.rushlane.com/feed  Honda ADV160 Arrives At Dealer Showroom – Deliveri (8h old) / Tata ICE Discounts Dec 2026 Up To Rs 1.7 L – Sierr (10h old) / New Honda Avancier Hybrid 7 Seater India Launch 20 (12h old)
+OK  GaadiWaadi               8 stories  https://gaadiwaadi.com/feed  JSW Reveals Why It Put New MG Car Launches In Indi (9h old) / BMW iX3 LWB India Launch Confirmed For February 20 (10h old) / Royal Enfield Hosts Third Edition Of Journeying Ac (12h old)
+NO  Autocar India            0 stories  https://www.autocarindia.com/rss: HTTP 410  
+OK  MotorBeam               12 stories  https://www.motorbeam.com/feed/  Barrier-Less Tolling Could Save Rs. 2000 Crore Ann (33h old) / Kia Cars To Get Costlier By Up To 2% From January  (33h old) / Hyundai Crosses 1 Crore Sales In India In 30 Years (37h old)
+NO  Autopunditz              0 stories  https://www.autopunditz.com/feed: HTTP 404  
+OK  Carscoops               12 stories  https://www.carscoops.com/feed/  Low Gear In An Automatic Car: When You Actually Ne (1h old) / V6 Vs. Turbo 4-Cylinder: Which Engine Makes More S (2h old) / 5.7L Hemi Reliability: Avoid These Years (3h old)
+OK  Electrek                11 stories  https://electrek.co/feed/  Forbidden fruit: Buick hybrid minivan gets 738 hp, (1h old) / Why NYC is trying to ban street-legal e-bikes (3h old) / More battery-powered locomotives headed to Union P (6h old)
+OK  Naya Patrika            20 stories  https://nayapatrikadaily.com/feed  ‘रिडिस्कभरि अफ डिस्कभरिज’ लोकार्पित (0h old) / नेकपाका संयोजक प्रचण्ड मकवानपुरको बागमतीमा, गोल्डक (0h old) / बर्दियामा अवैध उत्खनन गर्ने चालक सहित ट्याक्टर पक् (0h old)
+NO  Ekagaj                   0 stories  https://www.ekagaj.com/feed: HTTP 403  
+OK  Thaha Khabar             5 stories  https://thahakhabar.com/feed  मोटरसाइकल दुर्घटनामा एक युवकको मृत्यु (5h old) / बादलले आकास ढाकेसँगै चिसो बढ्यो (5h old) / लुम्बिनीमा अन्तरराष्ट्रिय सहकारी शान्ति सम्मेलन हु (6h old)
+NO  Pahilo Post              0 stories  https://www.pahilopost.com/feed: HTTP 526  
+NO  DC Nepal                 0 stories  https://www.dcnepal.com/feed: HTTP 403  
+OK  Kathmandu Press          5 stories  https://kathmandupress.com/feed  रास्वपा सभापति लामिछाने र भारतीय राजदूत दलेलाबिच भ (10h old) / विश्वकै ठुलो सिलाम साक्माको प्रतिमा (10h old) / कोशीले जित्यो पुरुष फुटबलको स्वर्ण (11h old)
+OK  Nepal Samaya             1 stories  https://nepalsamaya.com/feed  बाँकावीर क्षेत्रलाई ऐतिहासिक गन्तब्य बनाउने योजनाम (9h old)
+OK  News of Nepal           12 stories  https://newsofnepal.com/feed  ‘विदेशमा पसिना, स्वदेशमा सिर्जना’ (5h old) / बुटवलको व्यापार मेलाको प्रचारमा डिजिटल अभियान, टिक (9h old) / भोटेकोसीले घर मात्र होइन, भविष्य पनि बगायोआफन्त र  (9h old)
+OK  Rajdhani Daily          10 stories  https://rajdhanidaily.com/feed  अदालतभित्रका विकृति, विसंगति र भ्रष्टाचारविरुद्ध र (9h old) / यी हुन्- मन्त्रिपरिषद् भर्चुअल बैठकले गरेका ५ निर् (9h old) / वर्तमान सरकार बाढी र आँधीहुरी हो, यो सधैँ रहँदैन : (10h old)
+NO  Ukaalo                   0 stories  https://www.ukaalo.com/feed: HTTP 403  
+OK  Image Khabar            10 stories  https://imagekhabar.com/feed  हाइसको ठक्करबाट ६ वर्षीय बालकको मृत्यु, चालक प्रहर (9h old) / लगानी सहजीकरण र पूर्वाधार विकासका लागि ऐन संशोधन ग (9h old) / नेपाल ‘ए’ को लगातार दोस्रो जित, थाइल्याण्ड ७६ रनले (10h old)
+NO  Hamra Kura               0 stories  https://www.hamrakura.com/feed: HTTP 403  
+OK  Shilapatra               5 stories  https://shilapatra.com/feed  लुम्बिनीमा अन्तर्राष्ट्रिय सहकारी शान्ति सम्मेलन ह (6h old) / मोटरसाइकल दुर्घटनामा एक युवकको मृत्यु (6h old) / मुस्ताङको ध्ये थाङसुङमा भूमिगत पानीको स्रोत खोजिँद (6h old)
+OK  Nepal Khabar            19 stories  https://nepalkhabar.com/feed  कफीको कपबाट नेपाली ब्रान्ड बनाउने सपना (0h old) / बनबासामा नेपाल–भारत सीमा बैठक, सीमापार अपराध नियन् (0h old) / लुम्बिनीमा अन्तरराष्ट्रिय सहकारी शान्ति सम्मेलन हु (0h old)
+OK  Nepali Times            30 stories  https://nepalitimes.com/feed  How authentic is that pashmina you bought? (10h old) / Himalayan permafrost is permanent no longer (20h old) / Xtreme Free Fire Nepal (31h old)
+OK  Kathmandu Tribune       10 stories  https://kathmandutribune.com/feed  Can AI Save Journalism? (2303h old) / सुकरातहरुको नौनाडी गलेको छ (2906h old) / यात्रा मात्र होइन, जीवनको खोज: ‘फुकुवा’ का लेखक बी (3040h old)
+OK  Nepal Monitor           10 stories  https://nepalmonitor.com/feed  Nepal Launches $49.94 Million Project to Reduce Hi (231h old) / Nepal Tourism Board Explores New Strategies to Str (253h old) / One Night in Bandipur: A Stop Between Kathmandu an (469h old)
+NO  Hamro Kalam              0 stories  https://www.hamrokalam.com/feed: ConnectTimeout: HTTPSConnectionPool(host='www.hamrokalam.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.hamrokalam.com', port=443) at 0x7f773c370b00>, 'Connection to www.hamrokalam.com timed out. (conne  
+new stories found: 0
+{
+ "run": "2026-12-05 21:38 UTC",
+ "stories_in_app": 2400,
+ "new_found": 0,
+ "written_now": 0,
+ "today": {
+  "requests": 244,
+  "stories": 600,
+  "world": 6,
+  "exhausted": {}
+ },
+ "waiting": 39,
+ "left_out_old_or_undated": [],
+ "official": {},
+ "trade": {
+  "checked": 1796504827,
+  "problems": [
+   "\u0936\u094d\u0930\u093e\u0935\u0923_xpiw2eq.xlsx: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+   "FTS Upto Baishakh 208283_io1stl4.xlsx: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+   "FTS_Upto_Ashadh_82_83_gdfkmo9.xlsx: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+   "FTS_Upto_Jestha_82_83_ctvmaxh.xlsx: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+   "FTS_uptoAsoj_208283_1vbfk1w.xlsx: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+   "FTS_uptoKartik_2082_83_fqj8971.xlsx: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+   "FTS_uptoMagh_cb7msdt.xlsx: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+   "FTS_uptoMangsir_208283_b0hdenp.xlsx: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+   "FTS_uptoPush_208283_hh1l5q3.xlsx: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+   "FTS_uptochaitra_208283_mvac70g.xlsx: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+  ],
+  "latest": "Kartik 2083",
+  "error": "could not build"
+ },
+ "ai": {
+  "used_today": {
+   "gemini-3.1-flash-lite-preview": 157,
+   "gemini-flash-lite-latest": 69,
+   "gemini-3.5-flash-lite": 7,
+   "gemini-3.8-flash": 1
+  },
+  "models": [
+   "gemini-3.1-flash-lite-preview",
+   "gemini-flash-lite-latest",
+   "gemini-3.5-flash-lite",
+   "gemini-flash-latest",
+   "gemini-3.8-flash"
+  ],
+  "paused": {},
+  "requests": 0,
+  "stories": 0,
+  "rejected": [],
+  "errors": []
+ },
+ "newest_story_minutes_old": 220
+}
+sites not readable this run: Kantipur, Nagarik, Ujyaalo, Lokantar, Nepal Press, myRepublica, Aarthik News, Kantipur (alt), Kantipur (business), Bizshala, Nepalnews English, Spotlight Nepal, Online Khabar English (business2), Gadgetbyte Nepal, Auto Life Nepal, Autonepal, Ultimate Nepal, Tech Lekh, Autocar India, Autopunditz, Ekagaj, Pahilo Post, DC Nepal, Ukaalo, Hamra Kura, Hamro Kalam
