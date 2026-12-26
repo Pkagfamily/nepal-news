@@ -1,0 +1,122 @@
+OK  Onlinekhabar            40 stories  https://www.onlinekhabar.com/feed  बालेनको चुनावी भाषणले हौसिए, मूल्य निर्धारणले रिसा (0h old) / पूर्वी नेपालको पर्यटकीय नगरी भेडेटारमा कसरी हुँदैछ (0h old) / सन् २०२६ मा मलाई प्रभावित पारेका चार पुस्तक (0h old)
+NO  Kantipur                 0 stories  https://ekantipur.com/feed: HTTP 403  
+OK  Setopati                 4 stories  https://www.setopati.com/feed  एनएफएल : चितवनले खेलाडी भित्र्याउन गर्‍यो सबैभन्दा (0h old) / युक्रेनी सेनाको रोबोटले युद्धग्रस्त क्षेत्रबाट यसर (2h old) / चार बिरूवाबाट सुरू भएको सुन्तला खेती फैलियो गाउँभर (2h old)
+OK  Ratopati                26 stories  https://www.ratopati.com/feed  एस्टन भिल्लाको लगातार तेस्रो जित (0h old) / धार्मिक विवादपछि शाहरुखको ‘किङ’मा कैँची, दीपिका र  (0h old) / एनएफएल अक्सन : ७४ खेलाडी बिके, ६४ अनसोल्ड (0h old)
+NO  Nagarik                  0 stories  https://nagariknews.nagariknetwork.com/rss: HTTP 404  
+OK  Himal Khabar             5 stories  https://www.himalkhabar.com/feed  हाम्रो पुरातात्विक सम्पदा चोरेर भारतलाई बेच्ने को  (29h old) / वैदेशिक रोजगारीः ठगी, हैरानी र निराशाको मुहान (39h old) / मधेश प्रदेशको सत्ता राजनीति: भ्रष्टाचार र विकासहीन (77h old)
+OK  Baahrakhari              5 stories  https://baahrakhari.com/feed  एमाले महासचिव पोखरेलको प्रश्न : निषेधाज्ञाबाट कसला (0h old) / नेपाल पत्रकार मञ्चबाट पाँच पत्रकार सम्मानित (1h old) / राखेपले अवैधानिक भनेपछि ओलम्पिक कमिटीको साधारणसभा  (1h old)
+NO  Ujyaalo                  0 stories  https://ujyaaloonline.com/feed: HTTP 403  
+NO  Lokantar                 0 stories  https://lokaantar.com/feed: HTTP 404  
+NO  Nepal Press              0 stories  https://www.nepalpress.com/feed: HTTP 403  
+OK  Annapurna Post          20 stories  https://annapurnapost.com/rss  एक्सट्रीम एनर्जी ड्रिंक मुख्य प्रायोजक रहेको एनएफए (0h old) / दशरथ चन्द स्वास्थ्य विज्ञान विश्वविद्यालय सञ्चालनक (0h old) / केवल गणितीय बहुमतको भर पर्दा सरकार दीर्घकालीन रूपम (0h old)
+OK  Gorkhapatra             10 stories  https://gorkhapatraonline.com/rss  नीति, योजना र बजेटबिच तालमेल जरुरी : मुख्यमन्त्री  (0h old) / मुख्यमन्त्री आचार्यद्वारा सिस्ने खोला पुलको उद्घाट (2h old) / कञ्चनपुरका किसानलाई उखु बिक्री गर्न भ्याइ नभ्याइ (2h old)
+OK  Kathmandu Post          40 stories  https://kathmandupost.com/rss  As AI takes over Nepal’s signboards, local artists (0h old) / Shankar Nath Rimal, engineer who standardised Nepa (0h old) / Seven killed, 60 wounded in Houthi drone strike on (0h old)
+NO  myRepublica              0 stories  https://myrepublica.nagariknetwork.com/feed: HTTP 404  
+OK  Himalayan Times         40 stories  https://thehimalayantimes.com/rssFeed/15  Nepal moves to reopen solar power licensing and PP (30h old) / Sugarcane farmers shut Himalayan Sugar Mills as di (31h old) / Police seize 510 kg of suspected marijuana in aban (32h old)
+OK  Online Khabar English   20 stories  https://english.onlinekhabar.com/feed  Home Minister Sudan Gurung visits Pokhara for Tamu (28h old) / Nepalis to be able to make QR payments in India fr (28h old) / Govt proposes visa-free entry and stay in Nepal fo (28h old)
+OK  Onlinekhabar (business)  40 stories  https://www.onlinekhabar.com/content/business/feed  कान नसुन्ने व्यक्तिले आफैं सार्वजनिक सेवा लिन सक्न (9h old) / जापानमा ३ वर्ष काम गर्दै सिप सिक्ने बाटो खुल्यो, क (24h old) / नेपालीले १७ पुसदेखि भारतमा क्यूआरमार्फत भुक्तानी ग (28h old)
+OK  Annapurna Post (business)  20 stories  https://annapurnapost.com/rss/economy  एक्सट्रीम एनर्जी ड्रिंक मुख्य प्रायोजक रहेको एनएफए (0h old) / दशरथ चन्द स्वास्थ्य विज्ञान विश्वविद्यालय सञ्चालनक (0h old) / केवल गणितीय बहुमतको भर पर्दा सरकार दीर्घकालीन रूपम (0h old)
+OK  Online Khabar English (business)  20 stories  https://english.onlinekhabar.com/category/economy/feed  Nepalis to be able to make QR payments in India fr (28h old) / Which companies gained and lost the most as NEPSE  (32h old) / DigiTherapy secures Rs 777,000 investment from Sha (32h old)
+OK  Bizmandu                15 stories  https://bizmandu.com/feed  भारतले जुट उत्पादनमा सीभीडीको नयाँ दर तोक्यो, गोल् (0h old) / चार वर्षमा नेपालमा इभी आयात दोब्बरभन्दा बढी, २०२६  (6h old) / निर्माण सम्पन्न भएका आयोजनाको तत्काल भुक्तानी गर्न (7h old)
+OK  Arthasarokar            20 stories  https://arthasarokar.com/feed  क्रिसमस र अङ्ग्रेजी नयाँवर्षको आगमनसँगै ठमेलमा पर् (28h old) / सवारीसाधनको स्वरूप परिवर्तन गर्नेमाथि ट्राफिक प्रह (28h old) / गैरआवासीय नेपालीलाई नेपालमा आउन र बस्न भिसा नचाहिन (28h old)
+NO  Aarthik News             0 stories  https://aarthiknews.com/feed: HTTP 403  
+OK  Clickmandu              10 stories  https://clickmandu.com/feed  ‘अध्यादेश समृद्धिका लागि’, गृहमन्त्री गुरुङले गरे  (5h old) / किमाथांकामा सडक निरीक्षण गर्न पुगेका योजना प्रमुख  (5h old) / चौकीभिरमा फेरि सडक बन्द, पृथ्वी राजमार्गका यात्रुल (5h old)
+OK  Karobar Daily           40 stories  https://www.karobardaily.com/feed  बजेट अभावले १० प्रतिशत नि:शुल्क शय्या उपलब्ध गराउन (4h old) / राकम–मङ्गलसेन अप्टिकल फाइबर परियोजना उद्घाटन (5h old) / त्रिशूलीमा चार महिनापछि शव भेटियो (8h old)
+OK  Abhiyan Daily           20 stories  https://abhiyandaily.com/feed  चितवनलाई बृहत् पर्यटकीय गन्तव्य बनाइने, पूर्वाधार  (0h old) / पशुपति आर्यघाट क्षेत्रबाट साढे दुई मेट्रिकटन फोहर  (0h old) / बाँझो जमिनमा सुन्तला खेती : 'उत्पादन बगानबाटै बिक् (0h old)
+OK  New Business Age        20 stories  https://www.newbusinessage.com/feed  Pulchowk Campus Holds Hult Prize Orientation (0h old) / Al Jazeera Slams Pakistan Ban as 'Serious Escalati (0h old) / Forest Weeds Turned into Organic Fertiliser Create (0h old)
+OK  Nepal Live Today        10 stories  https://www.nepallivetoday.com/feed  Media’s role vital to strengthen democracy: Speake (17554h old) / Two people arrested for offensive conduct after NP (17602h old) / PM Oli felicitates NPL Champions Janakpur Bolts (17626h old)
+OK  Rising Nepal            10 stories  https://risingnepaldaily.com/rss  Chitwan to be developed into a major tourist desti (3h old) / Will work to uphold nation's image, Home Minister  (3h old) / Minister Dr Timilsina inaugurates Rakam-Mangalsen  (3h old)
+OK  Desh Sanchar            11 stories  https://deshsanchar.com/feed  देशमा उज्यालो नेपाल पार्टीको लहर आउँदै छः कुलमान घ (1h old) / स्थानीय तहकाे निर्वाचन समयमै गर्नुपर्छः प्रदीप पौड (1h old) / कोइलावासमा आँखा शिविर, ५९ जनाको मोतीबिन्दुको शल्यक (1h old)
+OK  Khabarhub               10 stories  https://khabarhub.com/feed  जापानमा भारी हिमपातका कारण दर्जनौँ उडान रद्द (0h old) / आगलागीमा परी एक महिला घाइते (1h old) / बाघको आक्रमणबाट एक जनाको मृत्यु (1h old)
+NO  Kantipur (alt)           0 stories  https://kantipurdaily.com/feed: HTTP 404  
+OK  ShareSansar             13 stories  https://www.sharesansar.com/category/latest  
+OK  Mero Lagani              8 stories  https://merolagani.com/NewsList.aspx  
+NO  Kantipur (business)      0 stories  https://ekantipur.com/business: HTTP 403  
+OK  B360 Nepal               5 stories  https://www.b360nepal.com/feed  Xtreme Energy Drink unveils Nepal Football League  (25h old) / The Russian House in Kathmandu inaugurates 'Reflec (30h old) / Russia-China trade cooperation significant for glo (30h old)
+NO  Bizshala                 0 stories  https://bizshala.com/feed: HTTP 404  
+OK  Nepalnews               12 stories  https://www.nepalnews.com/feed  एनएफएल अक्सन : ७४ खेलाडी बिक्री, ६४ खेलाडी अनसोल्ड (0h old) / दुर्गम क्षेत्रमा दूरसञ्चार सेवा सुधार गर्न १ हजार  (0h old) / ललितपुरको एक आना जग्गा पनि अरूलाई उपभोग गर्न दिन्न (0h old)
+NO  Nepalnews English        0 stories  https://english.nepalnews.com/feed: HTTP 403  
+OK  Ratopati English        30 stories  https://english.ratopati.com/feed  Mother's Letter to Daughter Reveals Cancer Diagnos (2h old) / Political Analyst Krishna Murari Bhandari Discusse (2h old) / Government's Nine Months: FDI Commitment Shrinks,  (2h old)
+NO  Spotlight Nepal          0 stories  https://www.spotlightnepal.com/feed: HTTP 403  
+OK  NEPSE Trading           19 stories  https://nepsetrading.com/news  
+OK  Bizshala (page)         30 stories  https://www.bizshala.com/  
+NO  Online Khabar English (business2)   0 stories  https://english.onlinekhabar.com/category/business/feed: no stories in feed  
+OK  Onlinekhabar (auto)     38 stories  https://www.onlinekhabar.com/content/auto/feed  एमएडब्लू वृद्धिको ‘चांगान मेगा एक्सचेन्ज कार्निभल’ (52h old) / लिपमोटर बी०३ एक्सले पायो युरो-एनक्याप र ए-एनक्याप  (52h old) / ‘इभोन इलेक्ट्रिक’ ले पायो शार्क ट्यांकमा साढे २ कर (72h old)
+OK  Online Khabar English (auto)  20 stories  https://english.onlinekhabar.com/category/auto/feed  Yamaha unveils Fascino 125 FI Hybrid in Nepal, pri (657h old) / Yamaha unveils new grey-green XSR 155 variant at N (800h old) / Yamaha XSR 155 combines retro styling with modern  (1228h old)
+OK  Techpana                30 stories  https://www.techpana.com/feed  साइबर आक्रमणबाट भारतीय बैंकमा एकपछि अर्को चोरी, जि (0h old) / ह्वाट्सएप, इन्स्टाग्राम र भीपीएनलाई कस्ने तयारीमा  (2h old) / रास्वपा सांसद जोडिएको अलपत्र पुलबारे प्रश्न सोध्दा (4h old)
+NO  Gadgetbyte Nepal         0 stories  https://gadgetbytenepal.com/feed: HTTP 404  
+NO  Auto Life Nepal          0 stories  https://autolifenepal.com/feed: ConnectionError: HTTPSConnectionPool(host='autolifenepal.com', port=443): Max retries exceeded with url: /feed (Caused by NameResolutionError("HTTPSConnection(host='autolifenepal.com', port=443): Failed to resolve 'autolifenepal.com' ([Errno -2] Name or service not kn  
+OK  Nepal Drives             5 stories  https://nepaldrives.com/feed  Leapmotor B03X Secures 5-Star Euro NCAP and ANCAP  (6h old) / NAIMA Concludes Second AGM, Sets Agenda for 2027 (6h old) / Golden Dragon Expands into Nepal with Electric Coa (7h old)
+NO  Autonepal                0 stories  https://autonepal.com/feed: SSLError: HTTPSConnectionPool(host='autonepal.com', port=443): Max retries exceeded with url: /feed (Caused by SSLError(SSLError(1, '[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1011)')))  
+NO  Ultimate Nepal           0 stories  https://www.ultimatenepal.com/feed: no stories in feed  
+NO  Tech Lekh                0 stories  https://www.techlekh.com/feed: no stories in feed  
+OK  Rushlane                 8 stories  https://www.rushlane.com/feed  Mahindra EV Can Slow Down For Potholes – Says Anan (4h old) / New Chery SUV Patented In India – Likely To Be Bas (7h old) / Top 20 CNG Cars Nov 2026 – Ertiga, Brezza, Nexon,  (10h old)
+OK  GaadiWaadi               8 stories  https://gaadiwaadi.com/feed  TVS’ Norton Bikes To Officially Launch In India Ne (6h old) / 5+ All-New Bike Launches To Watch Out For In The N (8h old) / Top 10 Car Launches To Watch Out For In The New Ye (9h old)
+NO  Autocar India            0 stories  https://www.autocarindia.com/rss: HTTP 410  
+OK  MotorBeam               12 stories  https://www.motorbeam.com/feed/  Toyota Innova Hycross Limo Launched At Rs. 19.99 L (101h old) / Buying A Used Hyundai Venue In Bangalore: What It  (101h old) / Used Car Ownership Transfer Rules 2027: 6 Month De (105h old)
+NO  Autopunditz              0 stories  https://www.autopunditz.com/feed: HTTP 404  
+OK  Carscoops               12 stories  https://www.carscoops.com/feed/  How Difficult Is It To Import Older Skyline GT-Rs? (0h old) / Why Wasn't The Mazda RX-8 Turbocharged? (1h old) / The Oldsmobile Cutlass Was Once America's Best-Sel (3h old)
+OK  Electrek                10 stories  https://electrek.co/feed/  The world’s largest offshore wind farm just genera (1h old) / Wheel-E Podcast: Biggest electric bike-related sto (26h old) / Give your parents BLUETTI backup power this Christ (41h old)
+OK  Naya Patrika            20 stories  https://nayapatrikadaily.com/feed  धनगढीमा अन्तरप्रदेश नीति तथा योजना सम्मेलन सुरु (0h old) / चितवनमा रहेका प्रधानमन्त्री शाह आइतबार काठमाडौं फर (0h old) / गणितीय बहुमतको भ्रममा नपर्न वरिष्ठ उपसभापति शर्माक (0h old)
+NO  Ekagaj                   0 stories  https://www.ekagaj.com/feed: HTTP 403  
+OK  Thaha Khabar             5 stories  https://thahakhabar.com/feed  एक-एक आना जग्गा जोडेर फुटबल मैदान बनाउँछौँ : प्रमु (0h old) / 'तीनै तहले सहकार्य र सहअस्थित्वको भावनाका साथ काम  (1h old) / आयोजनाको भुक्तानी नरोक्न मन्त्रीको निर्देशन, निषेध (1h old)
+NO  Pahilo Post              0 stories  https://www.pahilopost.com/feed: HTTP 526  
+NO  DC Nepal                 0 stories  https://www.dcnepal.com/feed: HTTP 403  
+OK  Kathmandu Press          5 stories  https://kathmandupress.com/feed  रूपान्तरणमा जोड दिँदै विश्वप्रकाश शर्माले भने– ‘सब (5h old) / ज्ञानेश्वरको ओरालोमा बस दुर्घटना, तीन जना घाइते (5h old) / सरकारले जनताको अपेक्षाअनुसार काम गर्न सकेन : महेश  (5h old)
+OK  Nepal Samaya             5 stories  https://nepalsamaya.com/feed  धनगढीका साहित्यकार पुष्प राज पाण्डेय भारतमा सम्मान (3h old) / 'नाति-नातिना हेर्न विदेश जाने, फर्किएपछि नियात्राक (3h old) / स्थानीय निर्वाचनमा युवालाई उम्मेदवार बनाउने जय नेप (4h old)
+OK  News of Nepal           12 stories  https://newsofnepal.com/feed  सविता महर्जनको प्रेरणादायी यात्रा : तरकारी पसलदेखि (0h old) / हावामा तैरने सयौं टन बादलको रहस्य, मौसम र वायुमण्ड (0h old) / दुई फिटको भैंसीको मूल्य एक करोड रुपैयाँ ! (4h old)
+OK  Rajdhani Daily          10 stories  https://rajdhanidaily.com/feed  अर्गानिक खेती गर्दै पर्साका महिला (3h old) / दशौँ संस्करणको पाङ्मा कप फुटबल उपाधि मकालुलाई (3h old) / सय विपन्न बालबालिकालाई शैक्षिक सामाग्री र न्यानो ल (3h old)
+NO  Ukaalo                   0 stories  https://www.ukaalo.com/feed: HTTP 404  
+OK  Image Khabar            10 stories  https://imagekhabar.com/feed  दोधारा चाँदनीमा बाघको आक्रमणबाट महिलाको मृत्यु (3h old) / एनएफएल अक्सनमा ७४ खेलाडी विक्री, ६४ अनसोल्ड (3h old) / मृत्युदण्डबाट नडराउने बताउँदै बंगलादेश फर्किने शेख (3h old)
+NO  Hamra Kura               0 stories  https://www.hamrakura.com/feed: HTTP 403  
+OK  Shilapatra               5 stories  https://shilapatra.com/feed  रवि लामिछाने निर्वाचन क्षेत्रमा पुगेको २४ घण्टामा  (2h old) / ललितपुरमा योमरी महोत्सव सुरु (तस्वीरहरू) (2h old) / शेख हसिना स्वदेश फर्किने तयारीले बंगलादेशमा तनाव,  (2h old)
+OK  Nepal Khabar            20 stories  https://nepalkhabar.com/feed  कांग्रेस मकवानपुरको अधिवेशन पुस १५ र १६ गते (0h old) / लोकतान्त्रिक तामाङ संघको राष्ट्रिय महाधिवेशन हेटौँ (0h old) / घाँस काट्न गएकी महिलाको बाघको आक्रमणबाट मृत्यु, दु (0h old)
+OK  Nepali Times            30 stories  https://nepalitimes.com/feed  Ceasefire without closure 20 years later (4h old) / Intentionally forgetting history (14h old) / Xtreme NFL logo launch (28h old)
+OK  Kathmandu Tribune       10 stories  https://kathmandutribune.com/feed  म फेरि आफ्नै बन्दै गएँ (39h old) / Can AI Save Journalism? (2802h old) / सुकरातहरुको नौनाडी गलेको छ (3404h old)
+OK  Nepal Monitor           10 stories  https://nepalmonitor.com/feed  Mohan Bahadur Chand named in Nature’s 10 for flood (203h old) / InterContinental Pokhara Resort opens beside Begna (203h old) / Nepal School Nurses Support Children After August  (273h old)
+NO  Hamro Kalam              0 stories  https://www.hamrokalam.com/feed: ConnectTimeout: HTTPSConnectionPool(host='www.hamrokalam.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.hamrokalam.com', port=443) at 0x7f4850afe8a0>, 'Connection to www.hamrokalam.com timed out. (conne  
+new stories found: 2
+{
+ "run": "2026-12-26 16:09 UTC",
+ "stories_in_app": 2400,
+ "new_found": 2,
+ "written_now": 0,
+ "today": {
+  "requests": 280,
+  "stories": 561,
+  "world": 6,
+  "exhausted": {}
+ },
+ "waiting": 2,
+ "left_out_old_or_undated": [],
+ "official": {},
+ "trade": {
+  "checked": 1798299401,
+  "problems": [],
+  "latest": "Asar 2083",
+  "error": "listing: 500 Server Error: Internal Server Error for url: https://www.customs.gov.np/"
+ },
+ "ai": {
+  "used_today": {
+   "gemini-3.1-flash-lite-preview": 139,
+   "gemini-flash-lite-latest": 66,
+   "gemini-3.5-flash-lite": 12,
+   "gemini-flash-latest": 2,
+   "gemini-3.8-flash": 2
+  },
+  "models": [
+   "gemini-3.1-flash-lite-preview",
+   "gemini-flash-lite-latest",
+   "gemini-3.5-flash-lite",
+   "gemini-flash-latest",
+   "gemini-3.8-flash"
+  ],
+  "paused": {},
+  "requests": 0,
+  "stories": 0,
+  "rejected": [],
+  "errors": []
+ },
+ "newest_story_minutes_old": 3
+}
+sites not readable this run: Kantipur, Nagarik, Ujyaalo, Lokantar, Nepal Press, myRepublica, Aarthik News, Kantipur (alt), Kantipur (business), Bizshala, Nepalnews English, Spotlight Nepal, Online Khabar English (business2), Gadgetbyte Nepal, Auto Life Nepal, Autonepal, Ultimate Nepal, Tech Lekh, Autocar India, Autopunditz, Ekagaj, Pahilo Post, DC Nepal, Ukaalo, Hamra Kura, Hamro Kalam
