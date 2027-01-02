@@ -1,0 +1,745 @@
+{
+ "run": "2027-01-02 12:29 UTC",
+ "stories_in_app": 2400,
+ "new_found": 4,
+ "written_now": 5,
+ "today": {
+  "requests": 192,
+  "stories": 371,
+  "world": 5,
+  "exhausted": {}
+ },
+ "waiting": 1,
+ "left_out_old_or_undated": [],
+ "official": {
+  "Customs": "53 listed, 0 new",
+  "IRD": "55 listed, 0 new",
+  "NRB": "10 listed, 0 new",
+  "Commerce": "55 listed, 0 new",
+  "Traffic Police": "7 listed, 0 new",
+  "KUKL": "50 listed, 0 new"
+ },
+ "trade": {
+  "checked": 1798891255,
+  "problems": [],
+  "latest": "Mangsir 2083",
+  "error": "could not build"
+ },
+ "ai": {
+  "used_today": {
+   "gemini-3.1-flash-lite-preview": 89,
+   "gemini-flash-lite-latest": 45,
+   "gemini-3.5-flash-lite": 15,
+   "gemini-flash-latest": 3,
+   "gemini-3.8-flash": 2
+  },
+  "models": [
+   "gemini-3.1-flash-lite-preview",
+   "gemini-flash-lite-latest",
+   "gemini-3.5-flash-lite",
+   "gemini-flash-latest",
+   "gemini-3.8-flash"
+  ],
+  "paused": {},
+  "requests": 1,
+  "stories": 5,
+  "rejected": [],
+  "errors": []
+ },
+ "sources": {
+  "Onlinekhabar": {
+   "ok": true,
+   "items": 39,
+   "feed": "https://www.onlinekhabar.com/feed",
+   "error": null,
+   "sample": [
+    "चुनावी हारजितले होइन, राष्ट्रिय भूमिकाले कांग्रेसक (0h old)",
+    "खाटमुनि लुकाइएको अवस्थामा भेटियो महिलाको शव, पति प (0h old)",
+    "विनोद चौधरीको दाबी- टिकट वितरणमा आर्थिक चलखेल भएन, (1h old)"
+   ]
+  },
+  "Kantipur": {
+   "ok": false,
+   "items": 0,
+   "feed": null,
+   "error": "https://ekantipur.com/feed: HTTP 403"
+  },
+  "Setopati": {
+   "ok": true,
+   "items": 5,
+   "feed": "https://www.setopati.com/feed",
+   "error": null,
+   "sample": [
+    "अमेरिका र इसराइली हमलामा इरानमा मृत्यु हुनेको संख् (0h old)",
+    "इसराइलले अमेरिकालाई भन्यो– खामेनी मारिएको हुन सक्न (0h old)",
+    "अमेरिका र इसराइलको हमलामा परी इरानमा ६० जनाको मृत् (1h old)"
+   ]
+  },
+  "Ratopati": {
+   "ok": true,
+   "items": 24,
+   "feed": "https://www.ratopati.com/feed",
+   "error": null,
+   "sample": [
+    "राष्ट्रिय एकतालाई मजबुत बनाउन कलम चलाउनुपर्छ : पूर (0h old)",
+    "त्रिविको बेथिति र ढिलासुस्तीविरुद्ध विराटनगरमा योग (0h old)",
+    "घोडाघोडीमा जलपन्छी गणना सुरु (0h old)"
+   ]
+  },
+  "Nagarik": {
+   "ok": false,
+   "items": 0,
+   "feed": null,
+   "error": "https://nagariknews.nagariknetwork.com/rss: HTTP 404"
+  },
+  "Himal Khabar": {
+   "ok": true,
+   "items": 5,
+   "feed": "https://www.himalkhabar.com/feed",
+   "error": null,
+   "sample": [
+    "सेनालाई व्यापार,व्यवसायबाट रोकौं (1h old)",
+    "गरीबप्रवर: राज्यको चोटाकोठामा नहटेको बिन्ती संस्का (25h old)",
+    "निर्वाचन क्षेत्रको सीमांकनमा लुकेको सत्ता स्वार्थ (47h old)"
+   ]
+  },
+  "Baahrakhari": {
+   "ok": true,
+   "items": 5,
+   "feed": "https://baahrakhari.com/feed",
+   "error": null,
+   "sample": [
+    "पश्चिम एसियामा रहेका नेपालीका लागि परराष्ट्र मन्त् (0h old)",
+    "अमेरिका–इजरायलको आक्रमणमा इरानभर कम्तीमा ६० जनाको  (0h old)",
+    "निशा अधिकारीको नियुक्तिमा पुनर्विचार गर्न पार्टीमा (1h old)"
+   ]
+  },
+  "Ujyaalo": {
+   "ok": false,
+   "items": 0,
+   "feed": null,
+   "error": "https://ujyaaloonline.com/feed: HTTP 403"
+  },
+  "Lokantar": {
+   "ok": false,
+   "items": 0,
+   "feed": null,
+   "error": "https://lokaantar.com/feed: HTTP 404"
+  },
+  "Nepal Press": {
+   "ok": false,
+   "items": 0,
+   "feed": null,
+   "error": "https://www.nepalpress.com/feed: HTTP 403"
+  },
+  "Annapurna Post": {
+   "ok": false,
+   "items": 0,
+   "feed": null,
+   "error": "https://annapurnapost.com/feed: HTTP 404"
+  },
+  "Gorkhapatra": {
+   "ok": true,
+   "items": 10,
+   "feed": "https://gorkhapatraonline.com/rss",
+   "error": null,
+   "sample": [
+    "कार दुर्घटना हुँदा तीन जना घाइते, दुईको अवस्था गम् (0h old)",
+    "नागरिकको सुरक्षा राज्यको पहिलो प्राथमिकता : सभापति (0h old)",
+    "सैन्य कारबाहीबाट मध्यपूर्व द्वन्द्व समाधान नहुने (1h old)"
+   ]
+  },
+  "Kathmandu Post": {
+   "ok": true,
+   "items": 40,
+   "feed": "https://kathmandupost.com/rss",
+   "error": null,
+   "sample": [
+    "Nepal urges citizens in West Asia to stay alert an (0h old)",
+    "Banking stocks defy sell-off as Nepse loses Rs82 b (0h old)",
+    "At least 31 members of Colombian armed group kille (0h old)"
+   ]
+  },
+  "myRepublica": {
+   "ok": false,
+   "items": 0,
+   "feed": null,
+   "error": "https://myrepublica.nagariknetwork.com/feed: HTTP 404"
+  },
+  "Himalayan Times": {
+   "ok": true,
+   "items": 40,
+   "feed": "https://thehimalayantimes.com/rssFeed/15",
+   "error": null,
+   "sample": [
+    "Martadi-Kolti road remains unfinished after 26 yea (27h old)",
+    "Snow blankets Muktinath, raising hopes for off-sea (29h old)",
+    "Chinese tourist dies, another rescued after drowni (30h old)"
+   ]
+  },
+  "Online Khabar English": {
+   "ok": true,
+   "items": 20,
+   "feed": "https://english.onlinekhabar.com/feed",
+   "error": null,
+   "sample": [
+    "Home Minister discusses digital border management  (23h old)",
+    "Eight arrested with pistol, ammunition and drugs i (24h old)",
+    "Body of missing seven-year-old Riyansh Dhakal foun (25h old)"
+   ]
+  },
+  "Onlinekhabar (business)": {
+   "ok": true,
+   "items": 40,
+   "feed": "https://www.onlinekhabar.com/content/business/feed",
+   "error": null,
+   "sample": [
+    "ऊर्जामन्त्रीका ९ महिना : अध्ययन गर्न बनाए समिति, ग (20h old)",
+    "सार्वजनिक यातायात क्षेत्रको वार्षिक नाफा ३ खर्ब, स (20h old)",
+    "बन्द सरकारी उद्योग ब्युँताउने कसरत : कतै लिज र बजे (21h old)"
+   ]
+  },
+  "Annapurna Post (business)": {
+   "ok": false,
+   "items": 0,
+   "feed": null,
+   "error": "https://annapurnapost.com/rss/economy: HTTP 404"
+  },
+  "Online Khabar English (business)": {
+   "ok": true,
+   "items": 20,
+   "feed": "https://english.onlinekhabar.com/category/economy/feed",
+   "error": null,
+   "sample": [
+    "NEPSE sheds 7.49 points as market declines for sec (25h old)",
+    "SuryaJyoti Life Insurance announces dividend (30h old)",
+    "Life Insurance Corporation announces dividend (30h old)"
+   ]
+  },
+  "Bizmandu": {
+   "ok": true,
+   "items": 15,
+   "feed": "https://bizmandu.com/feed",
+   "error": null,
+   "sample": [
+    "एक शताब्दी अघि सुरु भएको फोटो बुथ अब काठमाडौंमा बन (2h old)",
+    "खर्च होइन लगानीले दिन्छ वर्षौंसम्म नाफा, धनाढ्यहरु (10h old)",
+    "डलर बलियो हुँदा युरो र पाउण्डसँगै अधिकांश मुद्राको (11h old)"
+   ]
+  },
+  "Arthasarokar": {
+   "ok": true,
+   "items": 19,
+   "feed": "https://arthasarokar.com/feed",
+   "error": null,
+   "sample": [
+    "राष्ट्र बैंक र अदालतलाई अटेरी गरेको भन्दै माछापुच् (24h old)",
+    "इनम सापकोटालाई पुर्पक्षका लागि जेल चलान गर्न आदेश (25h old)",
+    "नयाँ वर्षमा ट्राफिक प्रहरीको कडाइ: उपत्यकामा दुई ह (26h old)"
+   ]
+  },
+  "Aarthik News": {
+   "ok": false,
+   "items": 0,
+   "feed": null,
+   "error": "https://aarthiknews.com/feed: HTTP 403"
+  },
+  "Clickmandu": {
+   "ok": true,
+   "items": 10,
+   "feed": "https://clickmandu.com/feed",
+   "error": null,
+   "sample": [
+    "सात महिनामा ६०६ किलो सुन तस्करीबाट बरामद, ९९ करोड  (1h old)",
+    "पाँच लाख दर्शक र ५० करोड कारोबारको लक्ष्यसहित चितव (1h old)",
+    "इरान युद्धको आगो खाडीबाट बाहिर फैलिने खतरा, ऊर्जा  (1h old)"
+   ]
+  },
+  "Karobar Daily": {
+   "ok": true,
+   "items": 40,
+   "feed": "https://www.karobardaily.com/feed",
+   "error": null,
+   "sample": [
+    "काठमाडौँ–तराईरमधेस द्रुतमार्ग: चुनौतीलाई सुल्झाएर  (3h old)",
+    "अपी हिमाल पदमार्गमा सामुदायिक होमस्टे, स्थानीयलाई  (7h old)",
+    "१२ वर्षदेखि अड्किएको बुटार–चुमखोला पुलको काममा तीव (8h old)"
+   ]
+  },
+  "Abhiyan Daily": {
+   "ok": true,
+   "items": 20,
+   "feed": "https://abhiyandaily.com/feed",
+   "error": null,
+   "sample": [
+    "यूएईमा रहेका नेपालीलाई सतर्क रहन दूतावासको आग्रह (0h old)",
+    "काठमाडौं–तराई/मधेस द्रुतमार्ग : चुनौतीलाई सुल्झाएर (0h old)",
+    "पाटन सङ्ग्रहालय विश्वका उत्कृष्ट १०० कला सङ्ग्रहाल (0h old)"
+   ]
+  },
+  "New Business Age": {
+   "ok": true,
+   "items": 20,
+   "feed": "https://www.newbusinessage.com/feed",
+   "error": null,
+   "sample": [
+    "UK Launches Carbon Border Tax, Raising Industry Co (0h old)",
+    "Air Spaces Shut, Flights Diverted After US-Israel  (0h old)",
+    "Nepali Injured by Falling Debris After Air Defence (0h old)"
+   ]
+  },
+  "Nepal Live Today": {
+   "ok": true,
+   "items": 10,
+   "feed": "https://www.nepallivetoday.com/feed",
+   "error": null,
+   "sample": [
+    "Media’s role vital to strengthen democracy: Speake (17718h old)",
+    "Two people arrested for offensive conduct after NP (17766h old)",
+    "PM Oli felicitates NPL Champions Janakpur Bolts (17790h old)"
+   ]
+  },
+  "Rising Nepal": {
+   "ok": true,
+   "items": 10,
+   "feed": "https://risingnepaldaily.com/rss",
+   "error": null,
+   "sample": [
+    "Patan Museum named among world's top 100 Art Museu (0h old)",
+    "491 persons benefitted from health camp (0h old)",
+    "Temkemaiyung fosters skill development in youths (1h old)"
+   ]
+  },
+  "Desh Sanchar": {
+   "ok": true,
+   "items": 12,
+   "feed": "https://deshsanchar.com/feed",
+   "error": null,
+   "sample": [
+    "मन्दिरमा युवतीमाथि भएको कुटपिटमा संलग्न आशंकामा के (0h old)",
+    "श्रीमतीको शव खाटमुनि लुकाएर भाग्ने तयारीमा रहेका श (1h old)",
+    "पश्चिम एसियामा रहेका नेपालीलाई परराष्ट्रले भन्योः  (1h old)"
+   ]
+  },
+  "Khabarhub": {
+   "ok": true,
+   "items": 10,
+   "feed": "https://khabarhub.com/feed",
+   "error": null,
+   "sample": [
+    "राष्ट्रिय एकता मजबुत बनाउन साहित्यकारले कलम चलाउनु (0h old)",
+    "त्रिविका प्रशासनिक काम छरितो बनाउन थप स्वायत्तता द (1h old)",
+    "पोखरामा राष्ट्रपति रनिङ शिल्ड तथा मेयर कप सुरु, ती (1h old)"
+   ]
+  },
+  "Kantipur (alt)": {
+   "ok": false,
+   "items": 0,
+   "feed": null,
+   "error": "https://kantipurdaily.com/feed: HTTP 404"
+  },
+  "ShareSansar": {
+   "ok": true,
+   "items": 13,
+   "feed": "https://www.sharesansar.com/category/latest",
+   "error": null
+  },
+  "Mero Lagani": {
+   "ok": true,
+   "items": 8,
+   "feed": "https://merolagani.com/NewsList.aspx",
+   "error": null
+  },
+  "Kantipur (business)": {
+   "ok": false,
+   "items": 0,
+   "feed": null,
+   "error": "https://ekantipur.com/business: HTTP 403"
+  },
+  "B360 Nepal": {
+   "ok": true,
+   "items": 5,
+   "feed": "https://www.b360nepal.com/feed",
+   "error": null,
+   "sample": [
+    "Rasuwa flood survivors receive over Rs 280 million (20h old)",
+    "Trump boosts tariff on autos from Canada to 35 pc  (20h old)",
+    "Tea exports through Kakarbhitta rise to Rs 2.03bn  (27h old)"
+   ]
+  },
+  "Bizshala": {
+   "ok": false,
+   "items": 0,
+   "feed": null,
+   "error": "https://bizshala.com/feed: HTTP 404"
+  },
+  "Nepalnews": {
+   "ok": true,
+   "items": 12,
+   "feed": "https://www.nepalnews.com/feed",
+   "error": null,
+   "sample": [
+    "त्रिविको प्रशासनिक ढिलासुस्ती अन्त्य गर्दै विकेन्द (1h old)",
+    "पश्चिम एसियामा रहेका नेपालीलाई उच्च सतर्कता अपनाउन (1h old)",
+    "रुसद्वारा इरान, इराक र इजरायलका लागि उडानमा अस्थाय (1h old)"
+   ]
+  },
+  "Nepalnews English": {
+   "ok": false,
+   "items": 0,
+   "feed": null,
+   "error": "https://english.nepalnews.com/feed: HTTP 403"
+  },
+  "Ratopati English": {
+   "ok": true,
+   "items": 30,
+   "feed": "https://english.ratopati.com/feed",
+   "error": null,
+   "sample": [
+    "Student Activist Begins Hunger Strike Against Trib (0h old)",
+    "Land Ownership Certificates Distribution Delayed D (0h old)",
+    "NRN Representative Dr. Hemraj Sharma Demands Amend (0h old)"
+   ]
+  },
+  "Spotlight Nepal": {
+   "ok": false,
+   "items": 0,
+   "feed": null,
+   "error": "https://www.spotlightnepal.com/feed: HTTP 403"
+  },
+  "NEPSE Trading": {
+   "ok": true,
+   "items": 21,
+   "feed": "https://nepsetrading.com/news",
+   "error": null
+  },
+  "Bizshala (page)": {
+   "ok": true,
+   "items": 30,
+   "feed": "https://www.bizshala.com/",
+   "error": null
+  },
+  "Online Khabar English (business2)": {
+   "ok": false,
+   "items": 0,
+   "feed": null,
+   "error": "https://english.onlinekhabar.com/category/business/feed: no stories in feed"
+  },
+  "Onlinekhabar (auto)": {
+   "ok": true,
+   "items": 38,
+   "feed": "https://www.onlinekhabar.com/content/auto/feed",
+   "error": null,
+   "sample": [
+    "अमेरिकाले चिनियाँ कारमाथि किन प्रतिबन्ध लगायो ? (27h old)",
+    "अत्याधुनिक प्रविधि र सुरक्षासहित होन्डा एलिभेट नेप (47h old)",
+    "नियोफिन हायर पर्चेजले चुक्ता पूँजी ५० करोड पुर्‍या (146h old)"
+   ]
+  },
+  "Online Khabar English (auto)": {
+   "ok": true,
+   "items": 20,
+   "feed": "https://english.onlinekhabar.com/category/auto/feed",
+   "error": null,
+   "sample": [
+    "Best electric scooters in Nepal in 2027: Prices, r (26h old)",
+    "Yamaha unveils Fascino 125 FI Hybrid in Nepal, pri (822h old)",
+    "Yamaha unveils new grey-green XSR 155 variant at N (965h old)"
+   ]
+  },
+  "Techpana": {
+   "ok": true,
+   "items": 30,
+   "feed": "https://www.techpana.com/feed",
+   "error": null,
+   "sample": [
+    "त्रिविको दीक्षान्त प्रमाणपत्रमा चरम लापरबाही, क्यू (0h old)",
+    "नागरिक एपको आधिकारिक फेसबुक पेजबाट अनधिकृत सामग्री (2h old)",
+    "सरकारी कागजात बनाउन भोगेको सास्तीले जन्मिएको स्टार (2h old)"
+   ]
+  },
+  "Gadgetbyte Nepal": {
+   "ok": false,
+   "items": 0,
+   "feed": null,
+   "error": "https://gadgetbytenepal.com/feed: HTTP 404"
+  },
+  "Auto Life Nepal": {
+   "ok": false,
+   "items": 0,
+   "feed": null,
+   "error": "https://autolifenepal.com/feed: ConnectionError: HTTPSConnectionPool(host='autolifenepal.com', port=443): Max retries exceeded with url: /feed (Caused by NameResolutionError(\"HTTPSConnection(host='autolifenepal.com', port=443): Failed to resolve 'autolifenepal.com' ([Errno -2] Name or service not kn"
+  },
+  "Nepal Drives": {
+   "ok": true,
+   "items": 5,
+   "feed": "https://nepaldrives.com/feed",
+   "error": null,
+   "sample": [
+    "MAW Vriddhi Completes Foton Electric Bus Driver Tr (52h old)",
+    "CFMOTO 250 Dual Gets New Year 2027 Offer with Disc (53h old)",
+    "Leapmotor B03X: Cute Face, Serious Pace (75h old)"
+   ]
+  },
+  "Autonepal": {
+   "ok": false,
+   "items": 0,
+   "feed": null,
+   "error": "https://autonepal.com/feed: SSLError: HTTPSConnectionPool(host='autonepal.com', port=443): Max retries exceeded with url: /feed (Caused by SSLError(SSLError(1, '[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1011)')))"
+  },
+  "Ultimate Nepal": {
+   "ok": false,
+   "items": 0,
+   "feed": null,
+   "error": "https://www.ultimatenepal.com/feed: no stories in feed"
+  },
+  "Tech Lekh": {
+   "ok": false,
+   "items": 0,
+   "feed": null,
+   "error": "https://www.techlekh.com/feed: no stories in feed"
+  },
+  "Rushlane": {
+   "ok": true,
+   "items": 8,
+   "feed": "https://www.rushlane.com/feed",
+   "error": null,
+   "sample": [
+    "Indian Auto Stocks 2026 – Maruti, Tata, Mahindra,  (2h old)",
+    "Honda 2W Sales Dec 2026 At 4.1 Lakh – CY2026 Sales (3h old)",
+    "Nissan Dec 2026 India Sales, Exports Nears 17k – A (6h old)"
+   ]
+  },
+  "GaadiWaadi": {
+   "ok": true,
+   "items": 8,
+   "feed": "https://gaadiwaadi.com/feed",
+   "error": null,
+   "sample": [
+    "Renault India Sales Grow 26.9% In 2026, New Duster (2h old)",
+    "Hyundai Posts Record 8.24 Lakh Sales In 2026 – Cre (5h old)",
+    "Toyota Clocks Over 3.91 Lakh Sales In 2026 Amid Ma (6h old)"
+   ]
+  },
+  "Autocar India": {
+   "ok": false,
+   "items": 0,
+   "feed": null,
+   "error": "https://www.autocarindia.com/rss: HTTP 410"
+  },
+  "MotorBeam": {
+   "ok": true,
+   "items": 12,
+   "feed": "https://www.motorbeam.com/feed/",
+   "error": null,
+   "sample": [
+    "Kawasaki Ninja H2 Returns To India, Prices Start A (195h old)",
+    "Updated Bajaj Pulsar NS125 Launched At Rs. 1 Lakh (219h old)",
+    "New Bus Safety Rules From April 2027: Three-Stage  (220h old)"
+   ]
+  },
+  "Autopunditz": {
+   "ok": false,
+   "items": 0,
+   "feed": null,
+   "error": "https://www.autopunditz.com/feed: HTTP 404"
+  },
+  "Carscoops": {
+   "ok": true,
+   "items": 12,
+   "feed": "https://www.carscoops.com/feed/",
+   "error": null,
+   "sample": [
+    "The Chinese Government Is Bringing Back Subsidies  (2h old)",
+    "A Small U.S. Shop Is Bringing Back The Wild 1990s  (13h old)",
+    "Audi Has Approval To Start Level 4 Testing In Germ (15h old)"
+   ]
+  },
+  "Electrek": {
+   "ok": true,
+   "items": 12,
+   "feed": "https://electrek.co/feed/",
+   "error": null,
+   "sample": [
+    "2026 Cadillac Lyriq-V review: The best Cadillac I’ (36h old)",
+    "These were the coolest, wildest, and strangest non (47h old)",
+    "MONEY TALKS: this electric truck fleet is saving $ (47h old)"
+   ]
+  },
+  "Naya Patrika": {
+   "ok": true,
+   "items": 20,
+   "feed": "https://nayapatrikadaily.com/feed",
+   "error": null,
+   "sample": [
+    "काठ आपूर्तिको झन्झट हटाउन ऐन संशोधन गर्दैछौँः मुख् (0h old)",
+    "रियान्स ढकाल मृत्यु प्रकरणमा थप दुईजना पक्राउ, चार (0h old)",
+    "खाडी क्षेत्रमा रहेका नेपालीको सुरक्षाका लागि तत्का (0h old)"
+   ]
+  },
+  "Ekagaj": {
+   "ok": false,
+   "items": 0,
+   "feed": null,
+   "error": "https://www.ekagaj.com/feed: HTTP 403"
+  },
+  "Thaha Khabar": {
+   "ok": true,
+   "items": 5,
+   "feed": "https://thahakhabar.com/feed",
+   "error": null,
+   "sample": [
+    "काँग्रेसलाई कमजोर बनाए जनता कमजोर हुन्छन् : डिला स (0h old)",
+    "वरिष्ठ अधिकारी बाघेरी अमेरिकी आक्रमणमा मारिएको इरा (0h old)",
+    "दाम्लोले बाँधिएका सिंहबहादुरको उद्धार (1h old)"
+   ]
+  },
+  "Pahilo Post": {
+   "ok": false,
+   "items": 0,
+   "feed": null,
+   "error": "https://www.pahilopost.com/feed: HTTP 526"
+  },
+  "DC Nepal": {
+   "ok": false,
+   "items": 0,
+   "feed": null,
+   "error": "https://www.dcnepal.com/feed: HTTP 403"
+  },
+  "Kathmandu Press": {
+   "ok": true,
+   "items": 5,
+   "feed": "https://kathmandupress.com/feed",
+   "error": null,
+   "sample": [
+    "मध्यपूर्वको अवस्थालाई मध्यनजर गर्दै यूएईमा रहेका न (2h old)",
+    "मध्यपूर्वमा तत्काल युद्धविराम कायम गरियोस् : अध्यक (2h old)",
+    "राष्ट्रिय सभाको २२औँ अधिवेशन सफल बनाउन अध्यक्ष दाह (2h old)"
+   ]
+  },
+  "Nepal Samaya": {
+   "ok": true,
+   "items": 5,
+   "feed": "https://nepalsamaya.com/feed",
+   "error": null,
+   "sample": [
+    "कांग्रेस लुम्बिनी प्रदेश अधिवेशन सुरु,सभापति थापाल (2h old)",
+    "इरानसँगको तनावपछि इजरायलमा सुरक्षा सतर्कता बढाइयो, (3h old)",
+    "एउटा होस्टेलको गल्तीले सबैलाई दोषी नबनाऔँ : व्यवसा (3h old)"
+   ]
+  },
+  "News of Nepal": {
+   "ok": true,
+   "items": 12,
+   "feed": "https://newsofnepal.com/feed",
+   "error": null,
+   "sample": [
+    "पोखरामा ३६० एम्पुल लागुऔषधसहित दुई युवक पक्राउ (0h old)",
+    "एक भारतीयसहित ११ निर्माण कम्पनी सार्वजनिक खरिदको क (1h old)",
+    "इरानमाथि ट्रम्पको पुनः सैन्य आक्रमण, अमेरिकामा चर् (2h old)"
+   ]
+  },
+  "Rajdhani Daily": {
+   "ok": true,
+   "items": 9,
+   "feed": "https://rajdhanidaily.com/feed",
+   "error": null,
+   "sample": [
+    "इजरायलको रक्षा मन्त्रालय ध्वस्त पारेको इरानको दाबी (1h old)",
+    "पश्चिम एसियामा विकसित हुँदै गएको सुरक्षा परिस्थिति (1h old)",
+    "धार्मिक अभियन्तामार्फत् गाउँगाउँमा आँखा स्वास्थ्य  (1h old)"
+   ]
+  },
+  "Ukaalo": {
+   "ok": false,
+   "items": 0,
+   "feed": null,
+   "error": "https://www.ukaalo.com/feed: HTTP 404"
+  },
+  "Image Khabar": {
+   "ok": true,
+   "items": 10,
+   "feed": "https://imagekhabar.com/feed",
+   "error": null,
+   "sample": [
+    "उदयपुरको गाईघाटमा आँखा स्वास्थ्यबारे धार्मिक अभियन (0h old)",
+    "‘नेपालमा शुरु भयो गगन एरा’: कांग्रेस उपसभापति आचार (0h old)",
+    "आयोजकलाई हराउँदै लमजुङ मर्स्याङ्दी त्रिवेणी कपको फ (0h old)"
+   ]
+  },
+  "Hamra Kura": {
+   "ok": false,
+   "items": 0,
+   "feed": null,
+   "error": "https://www.hamrakura.com/feed: HTTP 403"
+  },
+  "Shilapatra": {
+   "ok": true,
+   "items": 38,
+   "feed": "https://shilapatra.com/feed",
+   "error": null,
+   "sample": [
+    "त्रिविको प्रशासनिक काम छरितो बनाउन क्याम्पसलाई स्व (0h old)",
+    "खाडीमा द्वन्द्व चर्किएपछि सम्पर्कका लागि परराष्ट्र (1h old)",
+    "तुइन र तार बन्दै छ पासो, कहिले हुन्छ नेपाली आकाश स (1h old)"
+   ]
+  },
+  "Nepal Khabar": {
+   "ok": true,
+   "items": 20,
+   "feed": "https://nepalkhabar.com/feed",
+   "error": null,
+   "sample": [
+    "नवलपरासीमा भारतीय नम्बर प्लेटको गाडी दुर्घटना हुँद (0h old)",
+    "एनएफएलका लागि धनगढी एफसीमा नाइजेरियन स्ट्राइकर इले (0h old)",
+    "नेकपा नेता बराल भन्छन्- माधव नेपालले नैतिकताका आधा (0h old)"
+   ]
+  },
+  "Nepali Times": {
+   "ok": true,
+   "items": 30,
+   "feed": "https://nepalitimes.com/feed",
+   "error": null,
+   "sample": [
+    "Westerners in western Nepal (2h old)",
+    "Butterfly Effect (11h old)",
+    "2027: The year of municipalities (24h old)"
+   ]
+  },
+  "Kathmandu Tribune": {
+   "ok": true,
+   "items": 10,
+   "feed": "https://kathmandutribune.com/feed",
+   "error": null,
+   "sample": [
+    "म फेरि आफ्नै बन्दै गएँ (203h old)",
+    "Can AI Save Journalism? (2966h old)",
+    "सुकरातहरुको नौनाडी गलेको छ (3569h old)"
+   ]
+  },
+  "Nepal Monitor": {
+   "ok": true,
+   "items": 10,
+   "feed": "https://nepalmonitor.com/feed",
+   "error": null,
+   "sample": [
+    "Mohan Bahadur Chand named in Nature’s 10 for flood (367h old)",
+    "InterContinental Pokhara Resort opens beside Begna (367h old)",
+    "Nepal School Nurses Support Children After August  (438h old)"
+   ]
+  },
+  "Hamro Kalam": {
+   "ok": false,
+   "items": 0,
+   "feed": null,
+   "error": "https://www.hamrokalam.com/feed: ConnectTimeout: HTTPSConnectionPool(host='www.hamrokalam.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.hamrokalam.com', port=443) at 0x7f8134af61b0>, 'Connection to www.hamrokalam.com timed out. (conne"
+  },
+  "Search sweep (money news, last 2 days)": {
+   "ok": true,
+   "items": 69,
+   "feed": "site searches",
+   "error": null
+  }
+ },
+ "newest_story_minutes_old": 0
+}
